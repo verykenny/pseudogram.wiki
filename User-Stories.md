@@ -13,9 +13,10 @@
 ## Account Management
 * As a logged in user, I want to be able to upload a photo so that other people can see it.
 
+* As a logged in user, I want to be able to edit/delete photo.
+
 * As a logged in user, I want to be able to edit/delete comment on a particular photo.
 
-* As a logged in user, I want to be able to edit/delete photo.
 
 
 ## Images
@@ -25,11 +26,14 @@
 
 * As a logged in user, I want to be able to click the like button a second time in order to remove my like.
 
+
 ## Following
 * As a logged in user, I want to be able to follow my friends so that their photos are easier to find in the future.
 
+
 ## Photo Feed
 * As a logged in user, I want to be able to easily view a feed of my friends most recent photos so I can comment on them.
+
 
 ## Search
 * As a user, I would like to be able to search for a username so that I can see my friend's photos.
