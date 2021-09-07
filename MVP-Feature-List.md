@@ -15,6 +15,7 @@
 ## Likes
 * Logged in users can like an image
 * Logged in users can remove their like
+* Users can see the number of likes on an image page
 
 ## Comments on Images
 * Logged in users can leave a comment on an image
