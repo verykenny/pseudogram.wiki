@@ -1,8 +1,8 @@
 # User Stories
 ## User Auth
-* As an unregistered user, I want to be able to sign up for the website via a signup form so that I can start to leave comments on poutine I have had.
+* As an unregistered user, I want to be able to sign up for the website via a signup form so that I can start to upload my images.
 
-* As a user, I want to be able to log in via a login form so that I can check-in and leave a comment on poutine I have had.
+* As a user, I want to be able to log in via a login form so that I can check-in and leave comments on images.
 
 * As a user, I want an easy to find button that will allow me to sign in as a guest without signing in or logging in.
 
@@ -11,45 +11,30 @@
 
 
 ## Account Management
-* As a logged in user, I want to be able to view my profile page with my recent check-ins so that I can keep track of what I've tried and what I thought of it.
+* As a logged in user, I want to be able to upload a photo so that other people can see it.
 
-* As a logged in user, I want to be able to edit my comments on a particular check-in.
+* As a logged in user, I want to be able to edit/delete comment on a particular photo.
 
-* As a logged in user, I want to be able to delete a check-in. 
+* As a logged in user, I want to be able to edit/delete photo.
 
 
+## Images
+* As a logged in user, I want to be able to like an image so that people know I like it.
+
+* As a logged in user, I want to be able to leave a comment on an image so other people know what I thought of it.
+
+* As a logged in user, I want to be able to click the like button a second time in order to remove my like.
+
+## Following
+* As a logged in user, I want to be able to follow my friends so that their photos are easier to find in the future.
+
+## Photo Feed
+* As a logged in user, I want to be able to easily view a feed of my friends most recent photos so I can comment on them.
 
 ## Search
-
-* As a user, I want to be able to view all the poutine options so that I can find a good one to try.
-
-* As a user, I want to see a list of highly rated poutine options.
-
-* As a user, I want to be able to view all the stores that have poutine dishes.
-
-* As a user, I want to see a list of highly rated stores that have poutine dishes.
-
-* As a user, I want to be a able to see a list of all the poutine dishes that a store has.
-
-* As a user, I want to be able to see a list of recent check-ins so I can see where/what people are eating poutine right now.
+* As a user, I would like to be able to search for a username so that I can see my friend's photos.
 
 
-
-## Check In / Review
-
-* As a logged in user, I want to be able to check-in at a restaurant so people will know I was there.
-
-* As a logged in user, I want the option to leave comments on a poutine dish I have had when I check in so that other people will know what I thought about the dish.
-
-* As a logged in user, I want the option to leave a rating on a poutine dish I have had when I check in so that I can quickly let other people know what I thought about the dish.
-
-
-## Store Management
-
-* As a logged in user, I want to be able to add my store to the site so that I can manage it and have it listed on gravy-n-curds.
-
-* As the manager of a store, I want to be able to ad poutine dishes to my store so that people will know what dishes my store has.
-
-* As the manager of a store, I want to be able to edit the poutine dishes associated with my store.
-
-* As the manager of a store, I want to be able to delete the poutine dishes associated with my store.
+## Bonus
+### Search
+* As a user, I would like to be able to search based on photo tags so that I can see photos related to my search
