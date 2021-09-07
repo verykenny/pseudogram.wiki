@@ -30,6 +30,8 @@
 ## Following
 * As a logged in user, I want to be able to follow my friends so that their photos are easier to find in the future.
 
+* As a logged in user, I want to be able to unfollow my friends so that I no longer see their photos.
+
 
 ## Photo Feed
 * As a logged in user, I want to be able to easily view a feed of my friends most recent photos so I can comment on them.
