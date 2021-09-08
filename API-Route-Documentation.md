@@ -44,3 +44,14 @@ Add a comment to an image and return comment
 
 * `DELETE /api/comments/:commentId`
 Remove a comment from the database and return confirmation
+
+
+## Likes
+* `GET /api/likes`
+Return list of likes for images created by session user and their followers
+
+* `POST /api/likes/create`
+Add a like to an image and return like
+
+* `DELETE /api/like/:likeId`
+Remove a like from the database and return confirmation
