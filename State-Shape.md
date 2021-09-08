@@ -1,84 +1,49 @@
-# Example Redux State
+# Redux State
 ​
 ```javascript
 {
-   users: {
+   feed: {
       1: {
          id: 1,
-         username: "Demo",
-         email: "demo@aa.io"
-      },
-   },
-   todolists: {
-      1: {
-         id: 1,
-         title: "Chores",
-         description: "",
-         todo_item_ids: [1, 2, 3, 4]
+         userId: 1,
+         imgUrl: "url.com",
+         caption: "text here",
+         totalLikes: 0,
+         createdAt: timestamp
       },
       2: {
          id: 2,
-         title: "Groceries",
-         description: "Things I've eaten and need more of",
-         todo_item_ids: [5, 6, 7, 8]
+         userId: 1,
+         imgUrl: "url2.com",
+         caption: "text here2",
+         totalLikes: 0,
+         createdAt: timestamp
       },
    },
-   todos: {
+   following: {
       1: {
          id: 1,
-         title: "Kitchen counters",
-         description: "disinfect and rinse",
-         complete: false,
-         todolist_id: 1
+         userName: "john_smith",
+       },
+      2: {
+         id: 2,
+         userName: "jane_doe",
+       },
+   },
+   comments: {
+      1: {
+         id: 1,
+         userId: 2,
+         imgId: 1,
+         content: "some comment",
+         edited: false,
       },
       2: {
          id: 2,
-         title: "Clean toilet",
-         description: "disinfect and rinse",
-         complete: false,
-         todolist_id: 1
-      },
-      3: {
-         id: 3,
-         title: "Vacuum living room",
-         description: "",
-         complete: true,
-         todolist_id: 1
-      },
-      4: {
-         id: 4,
-         title: "Laundry",
-         description: "Wash, Dry, Fold AND put it away, please",
-         complete: false,
-         todolist_id: 1
-      },
-      5: {
-         id: 5,
-         title: "Bananas",
-         description: "organic, slightly green",
-         complete: false,
-         todolist_id: 2
-      },
-      6: {
-         id: 6,
-         title: "Eggs",
-         description: "",
-         complete: false,
-         todolist_id: 2
-      },
-      7: {
-         id: 7,
-         title: "Bread",
-         description: "",
-         complete: false,
-         todolist_id: 2
-      },
-      8: {
-         id: 8,
-         title: "Peanut Butter",
-         description: "it better be crunchy",
-         complete: false,
-         todolist_id: 2
+         userId: 3,
+         imgId: 1,
+         content: "some comment2",
+         edited: false,
       },
    },
    session: {
