@@ -1,0 +1,46 @@
+# API Routes
+## User Session Routes
+* `GET /api/session`
+Restore the user session
+
+* `POST /api/session`
+User log in
+
+* `DELETE /api/session`
+User log out
+
+* `POST /api/users`
+User sign up
+
+
+## Images
+* `GET /api/image_feed`
+Return list of images created by session user and their followers
+
+* `POST /api/image_feed/create`
+Add new image to database and return new image
+
+* `DELETE /api/image_feed/:imgId`
+Delete image from the database and return confirmation
+
+
+## Followers
+* `GET /api/followers`
+Return list of users that the session user follows
+
+* `POST /api/followers/create`
+Add a user for the session user to follow and return user
+
+* `DELETE /api/followers/:followerId`
+Remove a user from the session users follows list and return confirmation
+
+
+## Comments
+* `GET /api/comments`
+Return list of comments on images created by session user and their followers
+
+* `POST /api/comments/create`
+Add a comment to an image and return comment
+
+* `DELETE /api/comments/:commentId`
+Remove a comment from the database and return confirmation
