@@ -46,6 +46,18 @@
          edited: false,
       },
    },
+   likes: {
+      1: {
+         id: 1,
+         userId: 2,
+         imgId: 1,
+      },
+      2: {
+         id: 2,
+         userId: 3,
+         imgId: 1,
+      },
+   },
    session: {
       user: {
          id: 1,
