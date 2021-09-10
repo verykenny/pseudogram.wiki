@@ -51,6 +51,7 @@
          imgId: 1,
          content: "some comment",
          edited: false,
+         createdAt: timestamp
       },
       2: {
          id: 2,
@@ -58,6 +59,7 @@
          imgId: 1,
          content: "some comment2",
          edited: false,
+         createdAt: timestamp
       },
    },
    likes: {
