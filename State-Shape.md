@@ -24,10 +24,24 @@
       1: {
          id: 1,
          userName: "john_smith",
+         profileImgUrl: "url.here"
        },
       2: {
          id: 2,
          userName: "jane_doe",
+         profileImgUrl: "url.here"
+       },
+   },
+   followers: {
+      1: {
+         id: 1,
+         userName: "john_smith",
+         profileImgUrl: "url.here"
+       },
+      2: {
+         id: 2,
+         userName: "jane_doe",
+         profileImgUrl: "url.here"
        },
    },
    comments: {
@@ -61,7 +75,8 @@
    session: {
       user: {
          id: 1,
-         name: 'Demo'
+         name: 'Demo',
+         profileImgUrl: "url.here"
       }
    },
    errors: [
