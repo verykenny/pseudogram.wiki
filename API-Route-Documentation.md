@@ -20,6 +20,9 @@ Return list of images created by session user and their followers
 * `POST /api/image_feed/create`
 Add new image to database and return new image
 
+* `PUT /api/image_feed/:imgId`
+Edit image and return updated image
+
 * `DELETE /api/image_feed/:imgId`
 Delete image from the database and return confirmation
 
@@ -44,6 +47,9 @@ Return list of comments on images created by session user and their followers
 
 * `POST /api/comments/create`
 Add a comment to an image and return comment
+
+* `PUT /api/comments/:commentId`
+Edit comment and return updated comment
 
 * `DELETE /api/comments/:commentId`
 Remove a comment from the database and return confirmation
