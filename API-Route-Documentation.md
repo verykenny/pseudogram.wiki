@@ -14,7 +14,7 @@ User sign up
 
 
 ## Images
-* `GET /api/image_feed`
+* `GET /api/image_feed/images`
 Return list of images created by session user and their followers
 
 * `POST /api/image_feed/create`
