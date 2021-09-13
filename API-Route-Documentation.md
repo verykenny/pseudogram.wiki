@@ -12,6 +12,14 @@ User log out
 * `POST /api/users`
 User sign up
 
+* `GET /api/users`
+Return list of users
+
+* `GET /api/users/followers`
+Return list of users that the session user follows
+
+* `GET /api/users/followings`
+Return list of users that follow the session user
 
 ## Images
 * `GET /api/image_feed/images`
