@@ -26,10 +26,10 @@ Delete image from the database and return confirmation
 
 ## Followings
 * `GET /api/followings`
-Return list of users that the session user follows
+Return list of users that the session user is following
 
 * `GET /api/followers`
-Return list of users follow the session user
+Return list of users that follow the session user
 
 * `POST /api/followings/create`
 Add a user for the session user to follow and return user
