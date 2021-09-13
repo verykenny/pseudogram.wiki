@@ -24,7 +24,7 @@ Add new image to database and return new image
 Edit image and return updated image
 
 * `DELETE /api/image_feed/:imgId`
-Delete image from the database and return confirmation
+Delete image from the database and return image id
 
 
 ## Followings
