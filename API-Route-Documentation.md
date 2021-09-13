@@ -15,10 +15,10 @@ User sign up
 * `GET /api/users`
 Return list of users
 
-* `GET /api/users/:userId/followers`
+* `GET /api/users/:userId/followings`
 Return list of users that the session user follows
 
-* `GET /api/users/:userId/followings`
+* `GET /api/users/:userId/followers`
 Return list of users that follow the session user
 
 ## Images
