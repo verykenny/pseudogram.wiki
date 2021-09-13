@@ -3,22 +3,27 @@
 ```javascript
 {
    feed: {
-      1: {
-         id: 1,
-         userId: 1,
-         imgUrl: "url.com",
-         caption: "text here",
-         totalLikes: 0,
-         createdAt: timestamp
+      images: {
+         1: {
+             id: 1,
+             userId: 1,
+             imgUrl: "url.com",
+             caption: "text here",
+             totalLikes: 0,
+             createdAt: timestamp
+         },
+         2: {
+             id: 2,
+             userId: 1,
+             imgUrl: "url2.com",
+             caption: "text here2",
+             totalLikes: 0,
+             createdAt: timestamp
+         },
       },
-      2: {
-         id: 2,
-         userId: 1,
-         imgUrl: "url2.com",
-         caption: "text here2",
-         totalLikes: 0,
-         createdAt: timestamp
-      },
+      loading: false,
+      errors: []
+      
    },
    following: {
       1: {
