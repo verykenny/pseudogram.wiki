@@ -24,14 +24,17 @@ Add new image to database and return new image
 Delete image from the database and return confirmation
 
 
-## Followers
-* `GET /api/followers`
+## Followings
+* `GET /api/followings`
 Return list of users that the session user follows
 
-* `POST /api/followers/create`
+* `GET /api/followers`
+Return list of users follow the session user
+
+* `POST /api/followings/create`
 Add a user for the session user to follow and return user
 
-* `DELETE /api/followers/:followerId`
+* `DELETE /api/followings/:followingUserId`
 Remove a user from the session users follows list and return confirmation
 
 
