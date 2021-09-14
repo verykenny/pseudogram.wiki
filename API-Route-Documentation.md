@@ -22,7 +22,7 @@ Return list of users that userId follows
 Add a user for the session user to follow and return user
 
 * `DELETE /api/users/:userId/followings/delete`
-Remove a user from the session users follows list and return unfollowed user Id
+Remove a user from the session users follows list and return unfollowed user
 
 * `GET /api/users/:userId/followers`
 Return list of users that follow userId
