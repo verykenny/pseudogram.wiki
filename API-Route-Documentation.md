@@ -18,6 +18,12 @@ Return list of users
 * `GET /api/users/:userId/followings`
 Return list of users that userId follows
 
+* `POST /api/users/:userId/followings/create`
+Add a user for the session user to follow and return user
+
+* `DELETE /api/users/:userId/followings/delete`
+Remove a user from the session users follows list and return unfollowed user Id
+
 * `GET /api/users/:userId/followers`
 Return list of users that follow userId
 
@@ -39,17 +45,7 @@ Delete image from the database and return image id
 
 
 ## Followings
-* `GET /api/followings`
-Return list of users that the session user is following
 
-* `GET /api/followers`
-Return list of users that follow the session user
-
-* `POST /api/followings/create`
-Add a user for the session user to follow and return user
-
-* `DELETE /api/followings/:followingUserId`
-Remove a user from the session users follows list and return confirmation
 
 
 ## Comments
