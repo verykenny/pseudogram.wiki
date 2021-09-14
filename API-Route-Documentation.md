@@ -16,10 +16,10 @@ User sign up
 Return list of users
 
 * `GET /api/users/:userId/followings`
-Return list of users that the session user follows
+Return list of users that userId follows
 
 * `GET /api/users/:userId/followers`
-Return list of users that follow the session user
+Return list of users that follow userId
 
 ## Images
 * `GET /api/image_feed/images`
