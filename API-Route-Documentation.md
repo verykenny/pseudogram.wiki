@@ -69,5 +69,5 @@ Return list of likes for images created by session user and their followers
 * `POST /api/images/:imageId/likes/create`
 Add a like to an image and return like
 
-* `DELETE /api/like/:likeId`
+* `DELETE /api/likes/:likeId`
 Remove a like from the database and return confirmation
