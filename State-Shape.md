@@ -42,16 +42,20 @@
       errors: []
    },
    followers: {
-      1: {
-         id: 5,
-         userName: "john_smith5",
-         profileImgUrl: "url.here"
-       },
-      2: {
-         id: 6,
-         userName: "jane_doe6",
-         profileImgUrl: "url.here"
-       },
+      users: {
+         1: {
+            id: 1,
+            userName: "john_smith1",
+            profileImgUrl: "url.here"
+         },
+         2: {
+            id: 2,
+            userName: "jane_doe2",
+            profileImgUrl: "url.here"
+         },
+      },
+      loading:  false,
+      errors: []
    },
    comments: {
       1: {
