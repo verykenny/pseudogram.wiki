@@ -15,18 +15,6 @@ User sign up
 * `GET /api/users`
 Return list of users
 
-* `GET /api/users/:userId/followings`
-Return list of users that userId follows
-
-* `POST /api/users/:userId/followings/create`
-Add a user for the session user to follow and return user
-
-* `DELETE /api/users/:userId/followings/delete`
-Remove a user from the session users follows list and return unfollowed user
-
-* `GET /api/users/:userId/followers`
-Return list of users that follow userId
-
 * `GET /api/users/:userId/images`
 Return list of a users images with their comments and username/photo/id
 
@@ -45,14 +33,24 @@ Delete image from the database and return image id
 
 
 ## Followings
+* `GET /api/users/:userId/followings`
+Return list of users that userId follows
 
+* `POST /api/users/:userId/followings/create`
+Add a user for the session user to follow and return user
+
+* `DELETE /api/users/:userId/followings/delete`
+Remove a user from the session users follows list and return unfollowed user
+
+* `GET /api/users/:userId/followers`
+Return list of users that follow userId
 
 
 ## Comments
 * `GET /api/comments`
 Return list of comments on images created by session user and their followers
 
-* `POST /api/comments/create`
+* `POST /api/images/:imageId/comments/create`
 Add a comment to an image and return comment
 
 * `PUT /api/comments/:commentId`
@@ -66,7 +64,7 @@ Remove a comment from the database and return confirmation
 * `GET /api/likes`
 Return list of likes for images created by session user and their followers
 
-* `POST /api/likes/create`
+* `POST /api/images/:imageId/likes/create`
 Add a like to an image and return like
 
 * `DELETE /api/like/:likeId`
