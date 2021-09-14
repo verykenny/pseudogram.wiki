@@ -18,7 +18,7 @@ Return list of users
 
 
 ## Images
-* `GET /api/image_feed/images`
+* `GET /api/image_feed`
 Return list of images created by session user and their followers
 
 * `GET /api/users/:userId/images`
