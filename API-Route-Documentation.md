@@ -52,7 +52,7 @@ Return list of users that follow userId
 * `GET /api/comments`
 Return list of comments on images created by session user and their followers
 
-* `POST /api/images/:imageId/comments/create`
+* `POST /api/image_feed/:imageId/comments/create`
 Add a comment to an image and return comment
 
 * `PUT /api/comments/:commentId`
@@ -66,7 +66,7 @@ Remove a comment from the database and return comment
 * `GET /api/likes`
 Return list of likes for images created by session user and their followers
 
-* `POST /api/images/:imageId/likes/create`
+* `POST /api/image_feed/:imageId/likes/create`
 Add a like to an image and return like
 
 * `DELETE /api/likes/:likeId`
