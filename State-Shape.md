@@ -25,18 +25,6 @@
       errors: []
       
    },
-   users: {
-      1: {
-         id: 1,
-         userName: "john_smith1",
-         profileImgUrl: "url.here"
-       },
-      2: {
-         id: 2,
-         userName: "jane_doe2",
-         profileImgUrl: "url.here"
-       },
-   },
    following: {
       1: {
          id: 3,
