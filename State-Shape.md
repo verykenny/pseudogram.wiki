@@ -26,16 +26,20 @@
       
    },
    following: {
-      1: {
-         id: 3,
-         userName: "john_smith3",
-         profileImgUrl: "url.here"
-       },
-      2: {
-         id: 4,
-         userName: "jane_doe4",
-         profileImgUrl: "url.here"
-       },
+      users: {
+         1: {
+            id: 3,
+            userName: "john_smith3",
+            profileImgUrl: "url.here"
+         },
+         2: {
+            id: 4,
+            userName: "jane_doe4",
+            profileImgUrl: "url.here"
+         },
+      },
+      loading:  false,
+      errors: []
    },
    followers: {
       1: {
