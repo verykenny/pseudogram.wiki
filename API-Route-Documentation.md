@@ -64,7 +64,7 @@ Remove a comment from the database and return comment
 
 ## Likes
 * `GET /api/likes`
-Return list of likes for images created by session user and their followers
+Return list of likes for images created by session user and the users they follow
 
 * `POST /api/image_feed/:imageId/likes/create`
 Add a like to an image and return like
