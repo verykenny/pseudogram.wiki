@@ -15,12 +15,14 @@ User sign up
 * `GET /api/users`
 Return list of users
 
-* `GET /api/users/:userId/images`
-Return list of a users images with their comments and username/photo/id
+
 
 ## Images
 * `GET /api/image_feed/images`
 Return list of images created by session user and their followers
+
+* `GET /api/users/:userId/images`
+Return list of a users images with their comments and username/photo/id
 
 * `POST /api/image_feed/create`
 Add new image to database and return new image
