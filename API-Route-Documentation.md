@@ -21,6 +21,9 @@ Return list of users that userId follows
 * `GET /api/users/:userId/followers`
 Return list of users that follow userId
 
+* `GET /api/users/:userId/images`
+Return list of a users images with their comments and username/photo/id
+
 ## Images
 * `GET /api/image_feed/images`
 Return list of images created by session user and their followers
