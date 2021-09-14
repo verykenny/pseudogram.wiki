@@ -59,7 +59,7 @@ Add a comment to an image and return comment
 Edit comment and return updated comment
 
 * `DELETE /api/comments/:commentId`
-Remove a comment from the database and return confirmation
+Remove a comment from the database and return comment
 
 
 ## Likes
