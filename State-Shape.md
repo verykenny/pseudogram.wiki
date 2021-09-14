@@ -58,22 +58,26 @@
       errors: []
    },
    comments: {
-      1: {
-         id: 1,
-         userId: 2,
-         imgId: 1,
-         content: "some comment",
-         edited: false,
-         createdAt: timestamp
+      comments: {
+         1: {
+            id: 1,
+            userId: 2,
+            imgId: 1,
+            content: "some comment",
+            edited: false,
+            createdAt: timestamp
+         },
+         2: {
+            id: 2,
+            userId: 3,
+            imgId: 1,
+            content: "some comment2",
+            edited: false,
+            createdAt: timestamp
+         },
       },
-      2: {
-         id: 2,
-         userId: 3,
-         imgId: 1,
-         content: "some comment2",
-         edited: false,
-         createdAt: timestamp
-      },
+      loading:  false,
+      errors: []
    },
    likes: {
       1: {
