@@ -12,6 +12,9 @@ User log out
 * `POST /api/users`
 User sign up
 
+* `PUT /api/users/:userId`
+Update user and return updated user
+
 * `GET /api/users`
 Return list of users
 
