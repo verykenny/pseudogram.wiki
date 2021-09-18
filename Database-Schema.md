@@ -28,6 +28,7 @@
 | imgId       | integer   | not null     |
 | created_at  | datetime  | not null     |
  * `userId` references `Users` table
+ * `imgId` references `Images` table
 
 ## Comments
 | Column Name | Data Type | Details      |
