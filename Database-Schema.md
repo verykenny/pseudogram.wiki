@@ -1,1 +1,1 @@
-https://dbdiagram.io/d/6137e1f6825b5b0146f791a6
+![pseudogram database schema](https://github.com/verykenny/pseudogram/blob/main/planning/pseudogram-database-schema.png?raw=true)
